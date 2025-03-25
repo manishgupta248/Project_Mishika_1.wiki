@@ -4,18 +4,19 @@ This `DynamicForm` component is a reusable form solution for Next.js application
 
 ## Features
 
--   **Dynamic Field Configuration:**
-    -      Accepts an array of field configurations (`fields`) to render different input types dynamically.
-    -      Supports `text`, `textarea`, `file`, and `select` input types.
-    -      Allows setting labels, required status, placeholders, max lengths, and select options.
--   **Form State Management with `react-hook-form`:**
-    -      Utilizes `react-hook-form` for efficient form state management and validation.
-    -      Provides controlled inputs with automatic value tracking and validation.
-    -      Handles form submission with sanitized data.
--   **Input Sanitization:**
+**1.  Dynamic Field Configuration:**
+- Accepts an array of field configurations (`fields`) to render different input types dynamically.
+- Supports `text`, `textarea`, `file`, and `select` input types.
+- Allows setting labels, required status, placeholders, max lengths, and select options.
+
+**2.  Form State Management with `react-hook-form`:**
+- Utilizes `react-hook-form` for efficient form state management and validation
+- Provides controlled inputs with automatic value tracking and validation.
+- Handles form submission with sanitized data.
+3.  **Input Sanitization:**
     -      Automatically sanitizes text inputs and textareas by removing extra spaces and trimming leading/trailing spaces.
     -      Ensures data consistency and prevents unexpected input issues.
--   **Validation:**
+4.  **Validation:**
     -      Supports required and max length validations based on field configurations.
     -      Displays validation error messages below each field.
     -   `onTouched` mode for validation.
