@@ -1,0 +1,1 @@
+ <p>&copy; Akriti. All rights reserved.</p>
